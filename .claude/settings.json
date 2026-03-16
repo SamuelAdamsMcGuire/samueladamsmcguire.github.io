@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /home/samuel/projects/fraalliance -maxdepth 4 -type f \\\\\\(-name *.py -o -name *.ipynb \\\\\\))"
+    ]
+  }
+}
