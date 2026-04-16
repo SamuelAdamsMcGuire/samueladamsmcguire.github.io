@@ -6,7 +6,7 @@
 
 The core problem: fuel planners work from a published schedule that can be weeks or months out of date by the time flights actually operate. Airlines cancel flights, swap aircraft, add extra legs — and the planning system sees none of it. FLT is built to close that gap.
 
-F+ is the current production benchmark. Our goal is simple: beat it consistently and measurably, across airports, airlines, and seasons.
+F+ is the current production benchmark/maßstab. Our goal is simple: beat it consistently and measurably, across airports, airlines, and seasons.
 
 ---
 
